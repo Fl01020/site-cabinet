@@ -1,0 +1,268 @@
+# Configuration de l'interface d'édition Pages CMS (https://app.pagescms.org).
+# Chaque entrée ci-dessous correspond à un fichier de contenu du site.
+# La mise en page (src/_includes, src/css) n'est pas modifiable ici : un texte ne peut pas casser le design.
+
+media:
+  input: src/img
+  output: /img
+  categories: [image]
+
+content:
+  - name: reglages
+    label: Réglages du cabinet
+    type: file
+    path: src/_data/reglages.json
+    icon: Settings02Icon
+    fields:
+      - { name: nom_cabinet, label: Nom du cabinet, type: string, required: true }
+      - { name: praticienne, label: Nom de la praticienne, type: string, required: true }
+      - { name: profession, label: Profession, type: string }
+      - { name: telephone, label: Téléphone, type: string, required: true, description: "Format 06 14 67 93 82. Utilisé partout sur le site (boutons d'appel compris)." }
+      - { name: email, label: E-mail, type: string, required: true }
+      - { name: doctolib, label: Lien Doctolib, type: string, required: true }
+      - { name: fiche_afc, label: Lien de la fiche AFC, type: string }
+      - { name: adresse, label: Adresse (rue), type: string }
+      - { name: code_postal, label: Code postal, type: string }
+      - { name: ville, label: Ville, type: string }
+      - { name: acces, label: Accès (parking, plain-pied…), type: string }
+      - { name: tarif_premiere, label: Tarif première consultation (€), type: number, required: true }
+      - { name: duree_premiere, label: Durée première consultation, type: string }
+      - { name: tarif_suivi, label: Tarif consultation de suivi (€), type: number, required: true }
+      - { name: duree_suivi, label: Durée consultation de suivi, type: string }
+      - { name: paiement, label: Moyens de paiement et remboursement, type: text }
+      - { name: bandeau_rdv, label: Texte du bandeau « Prendre rendez-vous », type: string, description: "Le numéro de téléphone est ajouté automatiquement à la fin." }
+      - { name: rpps, label: N° RPPS, type: string }
+      - { name: adeli, label: N° ADELI, type: string }
+      - { name: siret, label: SIRET, type: string }
+      - { name: ape, label: Code APE, type: string }
+      - { name: associations, label: Associations (pied de page), type: string }
+      - { name: adresse_site, label: Adresse du site en ligne, type: string, description: "Ex. https://www.chiropraxie-lamballe.fr — à remplir à la mise en ligne définitive : active le plan du site pour Google et l'aperçu des partages." }
+
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      - name: accueil
+        label: Accueil
+        type: file
+        path: src/_data/accueil.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: surtitre, label: Surtitre, type: string }
+          - { name: titre, label: Grand titre, type: string }
+          - { name: texte, label: Texte d'accueil, type: text }
+          - { name: photo, label: Photo principale, type: image }
+          - { name: photo_texte, label: Description de la photo (accessibilité), type: string }
+          - name: atouts
+            label: Atouts (à côté des tarifs)
+            type: object
+            list: { max: 2 }
+            fields:
+              - { name: petit, label: Petit titre, type: string }
+              - { name: texte, label: Texte, type: string }
+          - { name: motifs_titre, label: Titre « motifs », type: string }
+          - { name: motifs_texte, label: Texte « motifs », type: text }
+          - { name: entreprise_surtitre, label: Encart entreprises · surtitre, type: string }
+          - { name: entreprise_titre, label: Encart entreprises · titre, type: string }
+          - { name: entreprise_texte, label: Encart entreprises · texte, type: text }
+          - name: entreprise_chiffres
+            label: Encart entreprises · chiffres clés
+            type: object
+            list: { max: 3 }
+            fields:
+              - { name: chiffre, label: Chiffre ou mot, type: string }
+              - { name: texte, label: Texte, type: string }
+          - { name: presentation_titre, label: Présentation · titre, type: string }
+          - { name: presentation_texte, label: Présentation · texte, type: text }
+
+      - name: chiropraxie
+        label: La chiropraxie
+        type: file
+        path: src/_data/chiropraxie.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: definition_titre, label: Définition · titre, type: string }
+          - { name: definition, label: Définition · texte, type: text }
+          - { name: definition_note, label: Définition · note, type: text }
+          - name: techniques
+            label: Techniques
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Texte, type: text }
+          - { name: profession_titre, label: Profession · titre, type: string }
+          - { name: profession_texte, label: Profession · texte, type: text }
+          - name: profession_chiffres
+            label: Profession · chiffres clés
+            type: object
+            list: { max: 3 }
+            fields:
+              - { name: chiffre, label: Chiffre, type: string }
+              - { name: texte, label: Texte, type: string }
+          - { name: seance_titre, label: Séance · titre, type: string }
+          - { name: seance_texte, label: Séance · texte, type: text }
+          - name: seance_etapes
+            label: Séance · étapes
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Texte, type: text }
+          - { name: benefices_titre, label: Bénéfices · titre, type: string }
+          - { name: benefices, label: Bénéfices · texte, type: rich-text, options: { format: html, media: false } }
+
+      - name: motifs
+        label: Motifs de consultation (page de synthèse)
+        type: file
+        path: src/_data/motifs.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: frequents_titre, label: Titre « motifs fréquents », type: string }
+          - { name: autres_titre, label: Titre « autres motifs », type: string }
+          - { name: autres, label: Autres motifs, type: string, list: true }
+          - { name: alerte_titre, label: Encadré rouge · titre, type: string }
+          - { name: alerte_points, label: Encadré rouge · points, type: string, list: true }
+
+      - name: entreprises
+        label: Entreprises
+        type: file
+        path: src/_data/entreprises.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: surtitre, label: Surtitre, type: string }
+          - { name: programme_titre, label: Programme · titre, type: string }
+          - { name: programme_texte, label: Programme · texte, type: rich-text, options: { format: html, media: false } }
+          - name: atouts
+            label: Encarts (regard clinique, méthode…)
+            type: object
+            list: { max: 2 }
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Texte, type: text }
+          - { name: bouton, label: Texte du bouton d'appel, type: string }
+          - name: etapes
+            label: Étapes de la démarche
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Texte, type: text }
+          - { name: aides_titre, label: Aides · titre, type: string }
+          - { name: aides_texte, label: Aides · texte, type: rich-text, options: { format: html, media: false } }
+          - { name: bandeau_titre, label: Bandeau final · titre, type: string }
+          - { name: bandeau_texte, label: Bandeau final · texte, type: string, description: "Le numéro de téléphone est ajouté automatiquement." }
+
+      - name: cabinet
+        label: Le cabinet et la praticienne
+        type: file
+        path: src/_data/cabinet.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - name: photos
+            label: Galerie photos
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: texte, label: Description (accessibilité), type: string }
+          - { name: portrait, label: Portrait de Mélanie (vide = rien ne s'affiche), type: image }
+          - { name: portrait_texte, label: Description du portrait (accessibilité), type: string }
+          - { name: mot, label: Mot de Mélanie (vide = rien ne s'affiche), type: text }
+          - { name: lieu_titre, label: Le lieu · titre, type: string }
+          - { name: lieu_texte, label: Le lieu · texte, type: text }
+          - { name: surtitre, label: Titre du parcours, type: string }
+          - { name: presentation, label: Présentation, type: rich-text, options: { format: html, media: false } }
+          - { name: presentation_note, label: Note sous la présentation, type: text }
+          - name: parcours
+            label: Parcours
+            type: object
+            list: true
+            fields:
+              - { name: libelle, label: Libellé, type: string }
+              - { name: texte, label: Texte, type: string }
+
+      - name: infos
+        label: Infos pratiques
+        type: file
+        path: src/_data/infos.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: horaires_titre, label: Quand venir · titre, type: string }
+          - { name: horaires_texte, label: Quand venir · texte, type: text }
+          - { name: communes, label: Communes voisines, type: text }
+          - { name: faq_titre, label: Titre FAQ, type: string }
+          - name: faq
+            label: Questions fréquentes
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{question}" } }
+            fields:
+              - { name: question, label: Question, type: string }
+              - { name: reponse, label: Réponse, type: text }
+
+      - name: information
+        label: Information patient (risques)
+        type: file
+        path: src/_data/information.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: resume_titre, label: Encadré · titre, type: string }
+          - { name: resume, label: Encadré · texte, type: rich-text, options: { format: html, media: false } }
+          - { name: contenu, label: Fiche complète, type: rich-text, options: { format: html, media: false } }
+          - { name: source, label: Source, type: string }
+
+      - name: mentions
+        label: Mentions légales
+        type: file
+        path: src/_data/mentions.json
+        fields:
+          - { name: seo_titre, label: Titre Google, type: string }
+          - { name: seo_description, label: Description Google, type: text }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: contenu, label: Contenu (après le bloc « Éditrice », rempli depuis les Réglages), type: rich-text, options: { format: html, media: false } }
+
+  - name: motifs_detail
+    label: Pages motifs (mal de dos, sciatique…)
+    type: collection
+    path: src/motifs
+    exclude: [motifs.11tydata.js]
+    filename: "{fields.nom_court}.md"
+    view:
+      fields: [titre, ordre]
+      primary: titre
+      sort: [ordre, titre]
+      default:
+        sort: ordre
+        order: asc
+    fields:
+      - { name: titre, label: Titre de la page, type: string, required: true }
+      - { name: nom_court, label: Nom court (tuile et fil d'Ariane), type: string, required: true }
+      - { name: resume, label: Résumé (tuile), type: string }
+      - { name: intro, label: Introduction, type: text }
+      - { name: ordre, label: Ordre d'affichage, type: number }
+      - { name: seo_titre, label: Titre Google, type: string }
+      - { name: seo_description, label: Description Google, type: text }
+      - { name: body, label: Contenu, type: rich-text, options: { format: html, media: false } }
+      - { name: alerte_titre, label: Encadré rouge · titre, type: string }
+      - { name: alerte_points, label: Encadré rouge · points, type: string, list: true }
+      - { name: alerte_note, label: Encadré rouge · note, type: text }

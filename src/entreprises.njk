@@ -1,0 +1,42 @@
+---
+layout: base.njk
+permalink: entreprises.html
+sans_bandeau_rdv: true
+eleventyComputed:
+  seo_titre: "{{ entreprises.seo_titre }}"
+  seo_description: "{{ entreprises.seo_description }}"
+---
+{%- set e = entreprises -%}{%- set r = reglages -%}
+<section class="ph"><div class="w"><h1>{{ e.titre }}</h1><p>{{ e.intro }}</p></div></section>
+<section class="peach"><div class="w two">
+  <div>
+    <p class="kicker">{{ e.surtitre }}</p>
+    <h2>{{ e.programme_titre }}</h2>
+    {{ e.programme_texte | safe }}
+    <div class="duo">
+{%- for x in e.atouts %}
+      <div><b>{{ x.titre }}</b><p>{{ x.texte }}</p></div>
+{%- endfor %}
+    </div>
+    <div class="cta"><a class="btn" href="mailto:{{ r.email }}?subject={{ "Prévention TMS en entreprise" | urlenc }}">{{ e.bouton }}</a><a class="btn line" href="tel:{{ r.telephone | tel }}">{{ r.telephone }}</a></div>
+    <p class="petit">{{ r.email }}</p>
+  </div>
+  <div>
+    <ol class="plan">
+{%- for x in e.etapes %}
+      <li><b>{{ x.titre }}</b><span>{{ x.texte }}</span></li>
+{%- endfor %}
+    </ol>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <div class="prose">
+    <h2>{{ e.aides_titre }}</h2>
+    {{ e.aides_texte | safe }}
+  </div>
+</div></section>
+<section class="rdvband"><div class="w">
+  <div><h2>{{ e.bandeau_titre }}</h2><p>{{ e.bandeau_texte }} : {{ r.telephone }}.</p></div>
+  <div class="cta"><a class="btn o" href="mailto:{{ r.email }}?subject={{ "Prévention TMS en entreprise" | urlenc }}">{{ e.bouton }}</a><a class="btn ghost" href="tel:{{ r.telephone | tel }}">Appeler le cabinet</a></div>
+</div></section>

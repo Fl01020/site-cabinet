@@ -1,0 +1,42 @@
+{
+  "seo_titre": "Prévention des TMS en entreprise · Lamballe, Côtes-d'Armor",
+  "seo_description": "Prévention des troubles musculo-squelettiques (TMS) pour les entreprises de Lamballe et des Côtes-d'Armor : audit des postes, programme, mise en œuvre et suivi.",
+  "titre": "Prévention des TMS en entreprise",
+  "intro": "Agir sur les postes, les gestes et l'organisation, avec vos équipes.",
+  "surtitre": "Vous êtes une entreprise ?",
+  "programme_titre": "Un programme construit avec vous",
+  "programme_texte": "<p>Les troubles musculo-squelettiques (TMS) représentent plus de 80 % des maladies professionnelles reconnues en France, selon l'INRS. Ils pèsent sur la santé des salariés, sur l'absentéisme et sur l'organisation.</p>\n<p>Mélanie François conçoit et réalise les actions de prévention, selon vos métiers et vos postes. Florian Barbier-Cazorla, chiropracteur et docteur en épidémiologie, la conseille sur l'audit et la mise en place.</p>",
+  "atouts": [
+    {
+      "titre": "Le regard clinique",
+      "texte": "Une chiropracteure qui connaît au quotidien les douleurs du dos et des articulations."
+    },
+    {
+      "titre": "La méthode scientifique",
+      "texte": "L'appui d'un docteur en épidémiologie : des données, une méthode et une évaluation dans la durée."
+    }
+  ],
+  "bouton": "Écrire au cabinet",
+  "etapes": [
+    {
+      "titre": "Diagnostic",
+      "texte": "Observation des postes, échanges avec les équipes, analyse de vos données (arrêts, AT-MP, document unique)."
+    },
+    {
+      "titre": "Programme sur mesure",
+      "texte": "Construit avec la direction, les salariés et votre service de santé au travail."
+    },
+    {
+      "titre": "Mise en œuvre",
+      "texte": "Ateliers, formation de relais internes, conseils d'aménagement des postes."
+    },
+    {
+      "titre": "Suivi et évaluation",
+      "texte": "Des indicateurs suivis dans le temps pour ajuster le programme et mesurer ses effets."
+    }
+  ],
+  "aides_titre": "Des aides pour financer la prévention",
+  "aides_texte": "<p>Certaines actions de prévention peuvent être aidées par l'Assurance Maladie. Les conditions changent et votre caisse régionale vous dira ce qui est finançable.</p>\n<p><a href=\"https://www.ameli.fr/entreprise/sante-travail/prevention/aides-financieres/subventions-1-50-salaries/prevention-risques-ergonomiques/presentation-generale\">Conditions détaillées sur ameli.fr</a></p>",
+  "bandeau_titre": "Un projet de prévention ?",
+  "bandeau_texte": "Écrivez-nous ou appelez le cabinet"
+}

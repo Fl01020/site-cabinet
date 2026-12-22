@@ -1,0 +1,32 @@
+{
+  "seo_titre": "Chiropracteure à Lamballe · Cabinet chiropratique de Lamballe",
+  "seo_description": "Mélanie François, chiropracteure à Lamballe (22) : mal de dos, cervicalgie, sciatique, bébés et femmes enceintes, prévention des TMS en entreprise. Rendez-vous sur Doctolib.",
+  "surtitre": "Mélanie François",
+  "titre": "Chiropracteure à Lamballe",
+  "texte": "Mal de dos, douleurs du cou, sciatique. La première consultation dure environ 1 heure. Elle commence par un échange et un examen, et rien n'est fait sans votre accord. Cabinet de plain-pied, parking gratuit.",
+  "photo": "/img/hero.jpg",
+  "photo_texte": "Salle de soin lumineuse du cabinet : table de chiropraxie, bureau et grandes fenêtres",
+  "atouts": [
+    {
+      "petit": "Sans ordonnance",
+      "texte": "Accès direct, orientation vers le médecin si besoin"
+    },
+    {
+      "petit": "Accès",
+      "texte": "Rez-de-chaussée, parking gratuit"
+    }
+  ],
+  "motifs_titre": "Pour quels motifs consulter ?",
+  "motifs_texte": "Les chiropracteurs prennent en charge les troubles de l'appareil locomoteur, à tout âge.",
+  "entreprise_surtitre": "Vous êtes une entreprise ?",
+  "entreprise_titre": "Prévenir les troubles musculo-squelettiques au travail",
+  "entreprise_texte": "Des actions de prévention construites avec vous, à partir de vos postes et de vos équipes, avec l'appui d'un docteur en épidémiologie.",
+  "entreprise_chiffres": [
+    {
+      "chiffre": "Plus de 80 %",
+      "texte": "des maladies professionnelles reconnues sont des troubles musculo-squelettiques (INRS)"
+    }
+  ],
+  "presentation_titre": "Votre chiropracteure",
+  "presentation_texte": "Mélanie François est diplômée de l'Institut Franco-Européen de Chiropraxie, où elle est aussi chargée d'enseignement. Elle reçoit, sur rendez-vous, les adultes, les enfants, les nourrissons et les femmes enceintes."
+}

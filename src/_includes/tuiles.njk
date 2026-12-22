@@ -1,0 +1,5 @@
+  <div class="tuiles mt">
+{%- for m in collections.motifs | trierMotifs %}
+    <a class="tile" href="{{ m.url | replace("/", "") }}"><h3>{{ m.data.nom_court }}</h3><p>{{ m.data.resume }}</p><span>En savoir plus</span></a>
+{%- endfor %}
+  </div>

@@ -1,0 +1,22 @@
+---
+layout: base.njk
+permalink: motifs.html
+eleventyComputed:
+  seo_titre: "{{ motifs.seo_titre }}"
+  seo_description: "{{ motifs.seo_description }}"
+---
+{%- set m = motifs -%}
+<section class="ph"><div class="w"><h1>{{ m.titre }}</h1><p>{{ m.intro }}</p></div></section>
+<section class="serre"><div class="w prose">
+{%- set al = m %}
+{% include "alerte.njk" %}
+</div></section>
+<section><div class="w">
+  <h2>{{ m.frequents_titre }}</h2>
+{% include "tuiles.njk" %}
+{%- if m.autres and m.autres.length %}
+  <h3 class="mt">{{ m.autres_titre }}</h3>
+  <ul class="chips">{% for x in m.autres %}<li>{{ x }}</li>{% endfor %}</ul>
+{%- endif %}
+</div></section>
+

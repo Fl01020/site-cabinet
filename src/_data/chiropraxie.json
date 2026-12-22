@@ -1,0 +1,61 @@
+{
+  "seo_titre": "La chiropraxie · Cabinet chiropratique de Lamballe",
+  "seo_description": "Qu'est-ce que la chiropraxie ? Définition, techniques, réglementation et déroulé d'une séance au cabinet chiropratique de Lamballe.",
+  "titre": "La chiropraxie",
+  "intro": "Une thérapie manuelle de prévention, de diagnostic et de traitement des troubles de l'appareil locomoteur.",
+  "definition_titre": "Définition",
+  "definition": "La chiropraxie s'intéresse aux douleurs et aux troubles du mouvement de la colonne vertébrale, des bras et des jambes. Le traitement est adapté à chaque patient, à partir d'un examen complet.",
+  "definition_note": "Vous pouvez consulter directement, sans ordonnance. Si vos symptômes demandent un diagnostic ou un traitement médical, la chiropracteure vous oriente vers votre médecin.",
+  "techniques": [
+    {
+      "titre": "Thérapie manuelle",
+      "texte": "Ajustements, mobilisations articulaires et travail des tissus mous."
+    },
+    {
+      "titre": "Préférence directionnelle",
+      "texte": "Recherche des mouvements et des positions qui soulagent, puis exercices à poursuivre chez soi."
+    },
+    {
+      "titre": "Kinesio taping",
+      "texte": "Bandes adhésives élastiques en complément du soin."
+    }
+  ],
+  "profession_titre": "Une profession encadrée",
+  "profession_texte": "Le titre de chiropracteur est reconnu par la loi depuis 2002. Il est réservé aux praticiens issus d'une formation agréée et enregistrés auprès de l'Agence régionale de santé.",
+  "profession_chiffres": [
+    {
+      "chiffre": "5 ans",
+      "texte": "de formation à temps plein après le baccalauréat"
+    },
+    {
+      "chiffre": "5 000 h",
+      "texte": "d'enseignement environ, dont des stages cliniques"
+    },
+    {
+      "chiffre": "RPPS",
+      "texte": "chaque praticien a un numéro au répertoire national des professionnels de santé"
+    }
+  ],
+  "seance_titre": "Le déroulé d'une séance",
+  "seance_texte": "La première consultation dure environ 1 heure, les séances de suivi environ 35 minutes.",
+  "seance_etapes": [
+    {
+      "titre": "Échange",
+      "texte": "Vos symptômes, vos antécédents, votre activité et vos traitements en cours."
+    },
+    {
+      "titre": "Examen",
+      "texte": "Tests orthopédiques et neurologiques, observation de la mobilité."
+    },
+    {
+      "titre": "Explications",
+      "texte": "Ce qui a été trouvé et le plan proposé. Si besoin, orientation vers votre médecin."
+    },
+    {
+      "titre": "Soin et conseils",
+      "texte": "Traitement manuel adapté, puis exercices ou conseils pour le quotidien."
+    }
+  ],
+  "benefices_titre": "Effets possibles et risques",
+  "benefices": "<p>Après une séance, une gêne, des courbatures ou une fatigue sont possibles pendant quelques heures à trois jours.</p>\n<p>Des complications graves existent. Elles sont très rares. Après une manipulation du cou, des atteintes d'une artère du cou et des accidents vasculaires cérébraux ont été décrits. Le lien de cause à effet est discuté et n'a jamais été établi avec certitude. C'est pourquoi un examen précède tout soin du cou, et vos antécédents comptent.</p>\n<p>Dans les 48 heures après un soin du cou, le cabinet reste joignable. <strong>Appelez le 15 sans attendre</strong> en cas de mal de tête brutal, de trouble de la vue, de la parole ou de l'équilibre, ou de faiblesse d'un côté du corps.</p>\n<p>Lors de la première séance, signalez vos antécédents, vos traitements (notamment anticoagulants) et toute grossesse.</p>"
+}

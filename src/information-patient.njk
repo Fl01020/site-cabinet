@@ -1,0 +1,15 @@
+---
+layout: base.njk
+permalink: information-patient.html
+eleventyComputed:
+  seo_titre: "{{ information.seo_titre }}"
+  seo_description: "{{ information.seo_description }}"
+---
+{%- set i = information -%}
+<section class="ph"><div class="w"><h1>{{ i.titre }}</h1><p>{{ i.intro }}</p></div></section>
+<section class="serre"><div class="w prose">
+  <div class="cadre"><h2>{{ i.resume_titre }}</h2>
+{{ i.resume | safe }}</div>
+{{ i.contenu | safe }}
+<p class="note">{{ i.source }}</p>
+</div></section>

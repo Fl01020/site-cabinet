@@ -1,0 +1,58 @@
+{
+  "seo_titre": "Mélanie François et le cabinet · Chiropracteure à Lamballe",
+  "seo_description": "Mélanie François, chiropracteure à Lamballe : diplôme de l'IFEC, master 2 STAPS, formation à la course à pied, enseignement. Le cabinet de plain-pied en photos.",
+  "titre": "Mélanie François",
+  "intro": "Chiropracteure à Lamballe",
+  "photos": [
+    {
+      "image": "/img/hero.jpg",
+      "texte": "Salle de soin avec table de chiropraxie et bureau"
+    },
+    {
+      "image": "/img/g1.jpg",
+      "texte": "Table de chiropraxie devant la fenêtre du cabinet"
+    }
+  ],
+  "surtitre": "Son parcours",
+  "presentation": "<p>Mélanie François est chiropracteure, diplômée de l'Institut Franco-Européen de Chiropraxie (IFEC). Elle est aussi titulaire d'un master 2 STAPS consacré à la psychologie, au contrôle moteur et à la performance sportive. Après une première année d'exercice à Nemours, elle s'est installée à Lamballe en 2022. Elle est chargée d'enseignement à l'IFEC.</p>",
+  "presentation_note": "Elle reçoit les adultes, les enfants, les nourrissons et les femmes enceintes, et intervient auprès des entreprises pour la prévention des TMS.",
+  "parcours": [
+    {
+      "libelle": "2021",
+      "texte": "Diplôme de chiropracteur, Institut Franco-Européen de Chiropraxie (IFEC)"
+    },
+    {
+      "libelle": "2020",
+      "texte": "Master 2 STAPS Psychologie, Contrôle Moteur et Performance Sportive (PCMPS), Université Paris-Saclay"
+    },
+    {
+      "libelle": "Formation",
+      "texte": "La Clinique Du Coureur : prévention et prise en charge des blessures en course à pied"
+    },
+    {
+      "libelle": "2021-2022",
+      "texte": "Exercice en cabinet à Nemours"
+    },
+    {
+      "libelle": "Depuis 2022",
+      "texte": "Cabinet chiropratique de Lamballe"
+    },
+    {
+      "libelle": "Enseignement",
+      "texte": "Chargée d'enseignement à l'IFEC"
+    },
+    {
+      "libelle": "Association",
+      "texte": "Membre de l'Association Française de Chiropraxie (AFC)"
+    },
+    {
+      "libelle": "Langues",
+      "texte": "Français, anglais"
+    }
+  ],
+  "portrait": "",
+  "portrait_texte": "Mélanie François dans la salle de soin du cabinet",
+  "mot": "",
+  "lieu_titre": "Le cabinet",
+  "lieu_texte": "Une salle de soin de plain-pied et lumineuse, avec une table de chiropraxie motorisée. Le cabinet est au 14 rue des Portes Plouaies. Le parking est gratuit."
+}

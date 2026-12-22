@@ -1,0 +1,60 @@
+{
+  "seo_titre": "Tarifs, accès et questions fréquentes · Cabinet chiropratique de Lamballe",
+  "seo_description": "Tarifs, adresse, parking, remboursement et questions fréquentes du cabinet chiropratique de Lamballe, rue des Portes Plouaies.",
+  "titre": "Infos pratiques",
+  "intro": "Tarifs, accès et réponses aux questions fréquentes.",
+  "horaires_texte": "Le cabinet reçoit sur rendez-vous du lundi au vendredi, et certains samedis. Les créneaux libres sont à jour sur Doctolib.",
+  "faq_titre": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Faut-il une ordonnance pour consulter ?",
+      "reponse": "Non. La chiropraxie est accessible en consultation directe."
+    },
+    {
+      "question": "Combien de temps dure une séance ?",
+      "reponse": "Environ 1 heure pour la première consultation, qui comprend l'échange et l'examen, et environ 35 minutes pour les séances de suivi."
+    },
+    {
+      "question": "Est-ce que ça craque, et est-ce obligatoire ?",
+      "reponse": "Certains ajustements produisent un bruit sec. Il n'est ni nécessaire ni un signe d'efficacité. Si vous ne voulez pas de ce geste, dites-le : d'autres techniques sont possibles."
+    },
+    {
+      "question": "Combien de séances faut-il ?",
+      "reponse": "Cela dépend de votre situation. Un plan vous est proposé après l'examen, puis réévalué. Sans amélioration, il est modifié, arrêté ou vous êtes orienté vers votre médecin."
+    },
+    {
+      "question": "J'ai de l'ostéoporose ou je prends un anticoagulant. Puis-je venir ?",
+      "reponse": "Signalez-le dès la prise de rendez-vous. Certains gestes seront écartés, et un avis de votre médecin peut être demandé avant."
+    },
+    {
+      "question": "La séance est-elle remboursée ?",
+      "reponse": "Elle n'est pas prise en charge par l'Assurance Maladie. Beaucoup de mutuelles prévoient un forfait pour les médecines manuelles : vérifiez votre contrat. Une note d'honoraires vous est remise."
+    },
+    {
+      "question": "Mon bébé peut-il consulter ?",
+      "reponse": "Oui. Avant 6 mois, aucune manipulation du crâne, de la face ou de la colonne n'est faite sans l'avis d'un médecin attestant l'absence de contre-indication. Pensez à apporter ce certificat et le carnet de santé."
+    },
+    {
+      "question": "Peut-on consulter pendant la grossesse ?",
+      "reponse": "Oui. Les techniques et les positions sont adaptées à la grossesse. Signalez votre grossesse et son suivi lors de la prise de rendez-vous."
+    },
+    {
+      "question": "Faut-il des radios ou une IRM ?",
+      "reponse": "Non, ce n'est pas obligatoire. Si vous avez des examens récents en rapport avec la douleur, apportez-les. Si un examen complémentaire semble utile, vous serez orienté vers votre médecin."
+    },
+    {
+      "question": "Comment s'habiller ?",
+      "reponse": "Une tenue souple et confortable : t-shirt, legging ou pantalon de survêtement, short si les jambes sont concernées. Retirez les bijoux volumineux. Si une partie de l'examen vous met mal à l'aise, dites-le au début de la séance."
+    },
+    {
+      "question": "Peut-on avoir mal après une séance ?",
+      "reponse": "Une gêne, des courbatures ou une fatigue sont possibles pendant quelques heures à trois jours. Des complications graves existent, elles sont très rares : la page Information patient les décrit. En cas de doute, contactez le cabinet ou votre médecin ; en urgence, appelez le 15."
+    },
+    {
+      "question": "Comment annuler ou déplacer un rendez-vous ?",
+      "reponse": "Depuis votre compte Doctolib ou par téléphone, le plus tôt possible pour libérer le créneau."
+    }
+  ],
+  "horaires_titre": "Quand venir",
+  "communes": "Le cabinet est à Lamballe-Armor, entre Saint-Brieuc et Dinan. On y vient aussi facilement depuis Pléneuf-Val-André, Erquy, Hillion ou Jugon-les-Lacs."
+}

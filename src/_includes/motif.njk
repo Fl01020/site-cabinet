@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<section class="ph"><div class="w"><p class="crumb"><a href="motifs.html">Motifs de consultation</a> › {{ nom_court }}</p><h1>{{ titre }}</h1><p>{{ intro }}</p></div></section>
+<section class="serre"><div class="w prose">
+{%- set al = { alerte_titre: alerte_titre, alerte_points: alerte_points, alerte_note: alerte_note } %}
+{% include "alerte.njk" %}
+{{ content | safe }}
+<p class="note">Ces informations sont générales et ne remplacent pas un avis médical. En cas de doute, parlez-en à votre médecin traitant.</p></div></section>

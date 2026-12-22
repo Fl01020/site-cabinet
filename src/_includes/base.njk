@@ -1,0 +1,114 @@
+{%- set r = reglages -%}
+{%- set nav = [["index.html","Accueil"],["chiropraxie.html","La chiropraxie"],["motifs.html","Motifs"],["entreprises.html","Entreprises"],["cabinet.html","Le cabinet"],["infos-pratiques.html","Infos pratiques"]] -%}
+{%- set here = page.url | replace("/", "") or "index.html" -%}
+{%- set base = r.adresse_site | replace(r/\/+$/, "") -%}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if env.noindex %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
+<title>{{ seo_titre | attr | safe }}</title>
+<meta name="description" content="{{ seo_description | attr | safe }}">
+<meta property="og:title" content="{{ seo_titre | attr | safe }}">
+<meta property="og:description" content="{{ seo_description | attr | safe }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="{{ r.nom_cabinet }}">
+{%- if base and here != "404.html" %}
+<meta property="og:url" content="{{ base }}/{{ '' if here == 'index.html' else here }}">
+<meta property="og:image" content="{{ base }}/{% partage accueil.photo %}">
+<link rel="canonical" href="{{ base }}/{{ '' if here == 'index.html' else here }}">
+{%- endif %}
+{%- if here == "404.html" %}
+<meta name="robots" content="noindex">
+<base href="{{ env.racine }}">
+{%- endif %}
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/menu.js" defer></script>
+{%- if here == "index.html" %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "Chiropractor",
+  "name": r.nom_cabinet,
+  "image": (base + "/img/partage.jpg") if base else undefined,
+  "logo": (base + "/img/logo.png") if base else undefined,
+  "url": base or undefined,
+  "telephone": r.telephone | tel,
+  "email": r.email,
+  "priceRange": (r.tarif_suivi | euros) + " – " + (r.tarif_premiere | euros),
+  "address": {"@type": "PostalAddress", "streetAddress": r.adresse, "postalCode": r.code_postal, "addressLocality": r.ville, "addressRegion": "Bretagne", "addressCountry": "FR"},
+  "employee": {"@type": "Person", "name": r.praticienne, "jobTitle": r.profession},
+  "sameAs": [r.doctolib, r.fiche_afc]
+} | json | safe }}</script>
+{%- endif %}
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <div class="w">
+    <a class="logo" href="index.html"><img src="img/logo-mark.png" width="150" height="128" alt=""><span class="wm"><span class="wm1">Cabinet chiropratique</span><span class="wm2">Lamballe</span></span></a>
+    <nav class="nav" aria-label="Menu principal">
+{%- for item in nav %}
+<a href="{{ item[0] }}"{% if here == item[0] or (item[0] == "motifs.html" and tags and "motifs" in tags) %} aria-current="page"{% endif %}>{{ item[1] }}</a>
+{%- endfor %}
+    </nav>
+    <a class="btn o rdv" href="{{ r.doctolib }}">Prendre rendez-vous</a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Menu principal">
+{%- for item in nav %}
+<a href="{{ item[0] }}"{% if here == item[0] or (item[0] == "motifs.html" and tags and "motifs" in tags) %} aria-current="page"{% endif %}>{{ item[1] }}</a>
+{%- endfor %}
+        <a class="btn o" href="{{ r.doctolib }}">Prendre rendez-vous</a>
+        <a class="btn line" href="tel:{{ r.telephone | tel }}">Appeler · {{ r.telephone }}</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="contenu">
+{{ content | safe }}
+{%- if not sans_bandeau_rdv %}
+<section class="rdvband"><div class="w">
+  <div><h2>Prendre rendez-vous</h2><p>{{ r.bandeau_rdv }} au {{ r.telephone }}.</p></div>
+  <div class="cta"><a class="btn o" href="{{ r.doctolib }}">Réserver sur Doctolib</a><a class="btn ghost" href="tel:{{ r.telephone | tel }}">Appeler le cabinet</a></div>
+</div></section>
+{%- endif %}
+</main>
+<footer>
+  <div class="w">
+    <img src="img/logo-380.png" width="380" height="314" loading="lazy" alt="Cabinet chiropratique Lamballe">
+    <div>
+      <h2>{{ r.nom_cabinet }}</h2>
+      <p>{{ r.adresse }}, {{ r.code_postal }} {{ r.ville }}</p>
+      <p><a href="tel:{{ r.telephone | tel }}">{{ r.telephone }}</a></p>
+      <p><a href="{{ r.doctolib }}">Prendre rendez-vous sur Doctolib</a></p>
+    </div>
+    <div>
+      <h2>{{ r.praticienne }}</h2>
+      <p>{{ r.profession }}, diplômée de l'IFEC</p>
+      <p>{{ r.associations }}</p>
+    </div>
+    <div>
+      <h2>Informations</h2>
+      <p><a href="infos-pratiques.html">Tarifs, accès et questions</a></p>
+      <p><a href="information-patient.html">Information patient : soins et risques</a></p>
+      <p><a href="entreprises.html">Prévention des TMS en entreprise</a></p>
+      <p><a href="mentions-legales.html">Mentions légales et données personnelles</a></p>
+    </div>
+  </div>
+</footer>
+<nav class="barre" aria-label="Contact rapide">
+  <a class="btn line" href="tel:{{ r.telephone | tel }}">Appeler</a>
+{%- if here == "entreprises.html" %}
+  <a class="btn o" href="mailto:{{ r.email }}?subject={{ "Prévention TMS en entreprise" | urlenc }}">Écrire</a>
+{%- else %}
+  <a class="btn o" href="{{ r.doctolib }}">Prendre rendez-vous</a>
+{%- endif %}
+</nav>
+</body>
+</html>

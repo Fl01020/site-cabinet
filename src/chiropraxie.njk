@@ -1,0 +1,47 @@
+---
+layout: base.njk
+permalink: chiropraxie.html
+eleventyComputed:
+  seo_titre: "{{ chiropraxie.seo_titre }}"
+  seo_description: "{{ chiropraxie.seo_description }}"
+---
+{%- set c = chiropraxie -%}
+<section class="ph"><div class="w"><h1>{{ c.titre }}</h1><p>{{ c.intro }}</p></div></section>
+<section><div class="w two">
+  <div>
+    <h2>{{ c.definition_titre }}</h2>
+    <p>{{ c.definition }}</p>
+    <p class="muted">{{ c.definition_note }}</p>
+  </div>
+  <div class="pile">
+{%- for t in c.techniques %}
+    <div class="card"><h3>{{ t.titre }}</h3><p>{{ t.texte }}</p></div>
+{%- endfor %}
+  </div>
+</div></section>
+
+<section class="alt"><div class="w">
+  <h2>{{ c.profession_titre }}</h2>
+  <p class="muted">{{ c.profession_texte }}</p>
+  <div class="g3 big3 mt">
+{%- for x in c.profession_chiffres %}
+    <div><b>{{ x.chiffre }}</b><p>{{ x.texte }}</p></div>
+{%- endfor %}
+  </div>
+</div></section>
+
+<section><div class="w steps">
+  <h2>{{ c.seance_titre }}</h2>
+  <p class="muted">{{ c.seance_texte }}</p>
+  <div class="g4 mt">
+{%- for e in c.seance_etapes %}
+    <div class="box"><span>{{ loop.index }}</span><h3>{{ e.titre }}</h3><p>{{ e.texte }}</p></div>
+{%- endfor %}
+  </div>
+</div></section>
+
+<section class="alt"><div class="w prose">
+  <h2>{{ c.benefices_titre }}</h2>
+  {{ c.benefices | safe }}
+  <p><a href="information-patient.html">Lire l'information patient complète</a></p>
+</div></section>

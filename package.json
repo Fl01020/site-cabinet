@@ -1,0 +1,14 @@
+{
+  "name": "site-cabinet",
+  "private": true,
+  "description": "Site du Cabinet chiropratique de Lamballe (Eleventy + Pages CMS)",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@sindresorhus/slugify": "^1.1.2"
+  }
+}

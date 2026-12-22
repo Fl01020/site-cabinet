@@ -3,7 +3,9 @@
   "seo_description": "Tarifs, adresse, parking, remboursement et questions fréquentes du cabinet chiropratique de Lamballe, rue des Portes Plouaies.",
   "titre": "Infos pratiques",
   "intro": "Tarifs, accès et réponses aux questions fréquentes.",
+  "horaires_titre": "Quand venir",
   "horaires_texte": "Le cabinet reçoit sur rendez-vous du lundi au vendredi, et certains samedis. Les créneaux libres sont à jour sur Doctolib.",
+  "communes": "Le cabinet est à Lamballe-Armor, entre Saint-Brieuc et Dinan. On y vient facilement depuis Pléneuf-Val-André, Erquy, Hillion ou Jugon-les-Lacs.",
   "faq_titre": "Questions fréquentes",
   "faq": [
     {
@@ -54,7 +56,5 @@
       "question": "Comment annuler ou déplacer un rendez-vous ?",
       "reponse": "Depuis votre compte Doctolib ou par téléphone, le plus tôt possible pour libérer le créneau."
     }
-  ],
-  "horaires_titre": "Quand venir",
-  "communes": "Le cabinet est à Lamballe-Armor, entre Saint-Brieuc et Dinan. On y vient aussi facilement depuis Pléneuf-Val-André, Erquy, Hillion ou Jugon-les-Lacs."
+  ]
 }
